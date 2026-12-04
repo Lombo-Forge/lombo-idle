@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="LomboIdle">
+  <defs>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb347"/><stop offset=".55" stop-color="#ff6a1a"/><stop offset="1" stop-color="#e23d0f"/></linearGradient>
+    <linearGradient id="emberV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset=".6" stop-color="#ff6a1a"/><stop offset="1" stop-color="#e23d0f"/></linearGradient>
+    <radialGradient id="glow" cx=".18" cy=".5" r=".6"><stop offset="0" stop-color="#ff6a1a" stop-opacity=".28"/><stop offset="1" stop-color="#0d0a08" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="#0d0a08"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+  <rect x="14" y="14" width="1172" height="272" rx="6" fill="none" stroke="#443528"/>
+  <rect x="22" y="22" width="1156" height="256" rx="4" fill="none" stroke="#2c231a"/>
+  <g transform="translate(150 150)">
+    <circle r="80" fill="#1a140f" stroke="url(#ember)" stroke-width="4"/>
+    <circle r="68" fill="none" stroke="#443528"/>
+    <path d="M-48 -48 H-14 V-42 H-22 V22 H40 V40 H-48 V34 H-40 V-42 H-48 Z" fill="url(#emberV)"/>
+    <g fill="url(#emberV)">
+      <rect x="2" y="-44" width="36" height="5" rx="2"/>
+      <rect x="2" y="13" width="36" height="5" rx="2"/>
+      <path d="M13 -24 H27 C25 -20 22 -18 20.8 -15 H19.2 C18 -18 15 -20 13 -24 Z"/>
+      <rect x="19.2" y="-15" width="1.6" height="17"/>
+      <path d="M9 12 C11 5 16 2.5 20 2 C24 2.5 29 5 31 12 Z"/>
+    </g>
+    <path d="M7 -39 H33 C33 -26 24 -19 22.5 -13.5 C24 -8 33 -1 33 13 H7 C7 -1 16 -8 17.5 -13.5 C16 -19 7 -26 7 -39 Z"
+          fill="none" stroke="url(#ember)" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <text x="270" y="118" fill="#b3a696" font-family="Cinzel, Georgia, serif" font-weight="700" font-size="26" letter-spacing="10">LOMBO</text>
+  <!-- wordmark trick: the letters fade out, I to E, like an account going quiet -->
+  <text x="266" y="194" font-family="Cinzel, Georgia, serif" font-weight="900" font-size="92" fill="url(#ember)">I<tspan fill-opacity=".78">D</tspan><tspan fill-opacity=".56">L</tspan><tspan fill-opacity=".36">E</tspan></text>
+  <text x="270" y="262" fill="#7d7264" font-family="Geist, system-ui, sans-serif" font-size="20">Finds Jellyfin accounts nobody uses, and tells you.</text>
+</svg>

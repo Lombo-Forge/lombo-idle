@@ -1,0 +1,17 @@
+# Drop-in service block. Put it in your own compose file, or run it on its own with:
+#   docker compose -f compose.example.yaml up -d
+services:
+  lombo-idle:
+    image: ghcr.io/lombo-forge/lombo-idle:latest   # or build: .
+    container_name: lombo-idle
+    restart: unless-stopped
+    env_file: .env
+    read_only: true
+    mem_limit: 128m
+    volumes:
+      - ./data:/data   # first-seen days, snoozes and sent warnings (the folder must be writable by uid 999)
+    # If Jellyfin is in another compose project, join its network:
+    # networks: [media]
+# networks:
+#   media:
+#     external: true
