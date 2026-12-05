@@ -30,8 +30,8 @@ Skipped: 2 admin, 1 ignored.
 - [Install in a minute](#install-in-a-minute)
 - [Commands](#commands)
 - [Settings](#settings)
-- [What stays the same in 0.x](#what-stays-the-same-in-0x)
-- [What is not verified](#what-is-not-verified)
+- [Versions](#versions)
+- [Known limits](#known-limits)
 - [FAQ](#faq)
 - [Go further](#go-further)
 - [Contributing and licence](#contributing-and-licence)
@@ -77,20 +77,20 @@ Everything is an environment variable, listed with defaults in [.env.example](.e
 | `LOMBO_IDLE_MAX_DISABLE_PER_RUN` | `3` | At most this many disables per run; the rest wait for the next one. |
 | `LOMBO_IDLE_IGNORE_USERS` | empty | Names that are never listed, comma-separated. |
 
-## What stays the same in 0.x
+## Versions
 
-Nothing is promised yet: settings and output may change before 1.0, and the release notes will say so.
+LomboIdle is at 0.x: settings and output may still change before 1.0, and the release notes will say so.
 The safety rules will not loosen: admins never touched, the per-run cap, the half-the-accounts guard, report mode by default.
 
-## What is not verified
+## Known limits
 
-- **It has run against a throwaway Jellyfin 12.4 only** (`test/real-jellyfin/run.sh`), with test accounts whose
-  activity dates were written into its database. Not yet on a server in use, nor on other Jellyfin versions.
+- **Tested on:** a throwaway Jellyfin 12.4 (`test/real-jellyfin/run.sh`), with test accounts whose activity dates were
+  written into its database. It has not run on a server in use, nor on other Jellyfin versions.
 - **What counts as activity** is Jellyfin's `LastActivityDate` and `LastLoginDate`. On 12.4 a sign-in and a client's
-  session reports (the app starting, playback) move it; plain browsing calls with an old sign-in did not in a short
-  test. Real apps send session reports when they open, but this was not checked app by app.
+  session reports (the app starting, playback) move it; plain browsing with an old sign-in did not in a short test.
+  Real apps send session reports when they open, but this was not checked app by app.
 - **Accounts that sign in through a plugin** (LDAP, single sign-on) were not tested.
-- Webhook delivery was tested only against a fake receiver, not Discord or Slack.
+- Webhook delivery was tested against a local receiver, not Discord or Slack.
 
 ## FAQ
 
